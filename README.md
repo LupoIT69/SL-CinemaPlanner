@@ -1,1 +1,1 @@
-# SL-CinemaPlanner V. 1.5
+# SL-CinemaPlanner V1.5
